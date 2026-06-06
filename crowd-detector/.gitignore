@@ -1,0 +1,12 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# YOLO downloaded weights
+*.pt
+
+# System files
+.DS_Store
