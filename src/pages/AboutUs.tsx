@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Utensils, Github, Download, Handshake } from 'lucide-react';
+import { Utensils, Github, Download, Handshake, Code } from 'lucide-react';
 import ThemeToggle from '../components/ThemeToggle';
 
 const AboutUs: React.FC = () => {
@@ -60,24 +60,73 @@ const AboutUs: React.FC = () => {
         {/* The Team Section */}
         <section className="mb-20">
           <h2 className="text-3xl font-bold mb-8 text-blue-900 dark:text-blue-300">The Team</h2>
-          <div className="bg-white dark:bg-gray-800/50 backdrop-blur-sm border border-gray-100 dark:border-gray-700/50 rounded-2xl p-8 shadow-lg">
-            <p className="text-gray-600 dark:text-gray-300 text-lg mb-6 leading-relaxed">
-              I'm a student-turned-founder who's lived the chaos we're solving. From coding 
-              all-nighters to negotiating with canteen owners, I've built Uni Cafes with grit, 
+          <div className="bg-white dark:bg-gray-800/50 backdrop-blur-sm border border-gray-100 dark:border-gray-700/50 rounded-2xl p-8 shadow-lg mb-12">
+            <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed">
+              We're a team of students-turned-founders who've lived the chaos we're solving. From coding 
+              all-nighters to negotiating with canteen owners, we've built Uni Cafes with grit, 
               caffeine, and a shared belief that no student should choose between food and time.
             </p>
-            <div className="mt-8">
-              <h3 className="text-xl font-bold text-blue-900 dark:text-blue-300 mb-4">Meet the face behind the app:</h3>
-              <div className="flex items-center space-x-4 bg-blue-50 dark:bg-blue-900/20 border border-blue-100 dark:border-blue-800/30 p-4 rounded-lg">
-                <div className="w-16 h-16 bg-blue-100 dark:bg-blue-800/50 rounded-full flex items-center justify-center">
-                  <svg className="w-8 h-8 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                  </svg>
+          </div>
+
+          <h3 className="text-2xl font-bold text-center text-blue-900 dark:text-blue-300 mb-8">Meet the Minds Behind Uni Cafes</h3>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Shrishti */}
+            <div className="bg-white dark:bg-gray-800/50 backdrop-blur-sm border border-gray-100 dark:border-gray-700/50 rounded-2xl p-6 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col items-center text-center">
+              <div className="w-20 h-20 bg-gradient-to-tr from-blue-500 to-indigo-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-md mb-4 relative overflow-hidden group">
+                <span className="relative z-10">S</span>
+                <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <Code className="w-6 h-6 text-white" />
                 </div>
-                <div>
-                  <h4 className="text-lg font-semibold text-blue-900 dark:text-blue-300">Shrishti (Founder)</h4>
-                  <p className="text-gray-600 dark:text-gray-400">Tech wizard who can debug code faster than you can say "burger".</p>
+              </div>
+              <h4 className="text-lg font-bold text-blue-900 dark:text-blue-300">Shrishti</h4>
+              <p className="text-green-600 dark:text-green-400 font-semibold text-sm mb-3">Co-Founder & Tech Lead</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
+                Tech wizard who can debug code faster than you can say "burger". Fuels the development with midnight coffee.
+              </p>
+              <div className="mt-auto flex space-x-3">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                  <Github className="w-5 h-5" />
+                </a>
+              </div>
+            </div>
+
+            {/* Nitya */}
+            <div className="bg-white dark:bg-gray-800/50 backdrop-blur-sm border border-gray-100 dark:border-gray-700/50 rounded-2xl p-6 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col items-center text-center">
+              <div className="w-20 h-20 bg-gradient-to-tr from-green-500 to-teal-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-md mb-4 relative overflow-hidden group">
+                <span className="relative z-10">N</span>
+                <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <Utensils className="w-6 h-6 text-white" />
                 </div>
+              </div>
+              <h4 className="text-lg font-bold text-blue-900 dark:text-blue-300">Nitya</h4>
+              <p className="text-green-600 dark:text-green-400 font-semibold text-sm mb-3">Co-Founder & Product Lead</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
+                Product visionary who mutters the big questions. Bridging the gap between student cravings and seamless campus design.
+              </p>
+              <div className="mt-auto flex space-x-3">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                  <Github className="w-5 h-5" />
+                </a>
+              </div>
+            </div>
+
+            {/* Anurag */}
+            <div className="bg-white dark:bg-gray-800/50 backdrop-blur-sm border border-gray-100 dark:border-gray-700/50 rounded-2xl p-6 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col items-center text-center">
+              <div className="w-20 h-20 bg-gradient-to-tr from-purple-500 to-pink-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-md mb-4 relative overflow-hidden group">
+                <span className="relative z-10">A</span>
+                <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <Handshake className="w-6 h-6 text-white" />
+                </div>
+              </div>
+              <h4 className="text-lg font-bold text-blue-900 dark:text-blue-300">Anurag</h4>
+              <p className="text-green-600 dark:text-green-400 font-semibold text-sm mb-3">Co-Founder & Operations Lead</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
+                Operations champion who connects the dots. Negotiating with canteen partners to ensure meals are hot and on time.
+              </p>
+              <div className="mt-auto flex space-x-3">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                  <Github className="w-5 h-5" />
+                </a>
               </div>
             </div>
           </div>
